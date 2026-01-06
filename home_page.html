@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TalentBridge - Connecting top talent with industry leading companies.">
+    <title>TalentBridge | Find Your Perfect Opportunity</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#8b5cf6', // Violet-500
+                            DEFAULT: '#7c3aed', // Violet-600 (Main Purple)
+                            dark: '#6d28d9', // Violet-700
+                            bg: '#f3f4f6' // Gray-100
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .fade-in-up { animation: fadeInUp 0.8s ease-out; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Chatbot Animation */
+        .chat-enter { animation: chatEnter 0.3s ease-out forwards; }
+        @keyframes chatEnter {
+            from { opacity: 0; transform: scale(0.9) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-sm fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-brand-dark tracking-tight">TalentBridge</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-900 font-medium hover:text-brand transition">Home</a>
+                    <a href="jobs.html" class="text-gray-500 font-medium hover:text-brand transition">Jobs</a>
+                    <a href="contact.html" class="text-gray-500 font-medium hover:text-brand transition">Contact</a>
+                    <a href="#" class="border-2 border-brand text-brand px-5 py-2 rounded-lg font-semibold hover:bg-brand hover:text-white transition">Login</a>
+                    <a href="#" class="bg-brand text-white px-5 py-2 rounded-lg font-semibold hover:bg-brand-dark transition shadow-lg shadow-brand/30">Post a Job</a>
+                </div>
+
+                <div class="md:hidden">
+                    <button class="text-gray-600 focus:outline-none"><i class="fa-solid fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-24 bg-gradient-to-br from-brand-dark to-purple-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center fade-in-up">
+            <span class="bg-white/10 text-white px-4 py-1 rounded-full text-sm font-semibold tracking-wide border border-white/20 mb-6 inline-block">
+                #1 Job Board for Tech & Creative
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                Find Your <span class="text-purple-300">Perfect Opportunity</span>
+            </h1>
+            <p class="text-lg md:text-xl text-purple-100 mb-10 max-w-2xl mx-auto">
+                Connect with top-tier companies. From startups to Fortune 500s, your next career move starts here.
+            </p>
+
+            <div class="bg-white p-2 rounded-xl shadow-2xl max-w-4xl mx-auto flex flex-col md:flex-row gap-2">
+                <div class="flex-1 flex items-center px-4 border-b md:border-b-0 md:border-r border-gray-200 py-3 md:py-0">
+                    <i class="fa-solid fa-magnifying-glass text-gray-400 mr-3"></i>
+                    <input type="text" placeholder="Job title, keywords..." class="w-full focus:outline-none text-gray-700">
+                </div>
+                <div class="flex-1 flex items-center px-4 border-b md:border-b-0 md:border-r border-gray-200 py-3 md:py-0">
+                    <i class="fa-solid fa-location-dot text-gray-400 mr-3"></i>
+                    <input type="text" placeholder="City or zip code" class="w-full focus:outline-none text-gray-700">
+                </div>
+                <button class="bg-brand text-white px-8 py-3 rounded-lg font-bold hover:bg-brand-dark transition w-full md:w-auto">
+                    Search Jobs
+                </button>
+            </div>
+            
+            <div class="mt-12 flex justify-center gap-8 md:gap-16 text-purple-200">
+                <div class="text-center">
+                    <p class="text-3xl font-bold text-white">10k+</p>
+                    <p class="text-sm">Active Jobs</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-3xl font-bold text-white">500+</p>
+                    <p class="text-sm">Companies</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-3xl font-bold text-white">24h</p>
+                    <p class="text-sm">Avg. Response</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold text-gray-900 mb-8">Popular Categories</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="p-6 border border-gray-100 rounded-xl hover:shadow-lg hover:border-brand/30 transition cursor-pointer group bg-gray-50">
+                    <i class="fa-solid fa-code text-3xl text-brand mb-3 group-hover:scale-110 transition"></i>
+                    <h3 class="font-semibold text-gray-900">Development</h3>
+                    <p class="text-sm text-gray-500">120+ Jobs</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-xl hover:shadow-lg hover:border-brand/30 transition cursor-pointer group bg-gray-50">
+                    <i class="fa-solid fa-pen-nib text-3xl text-brand mb-3 group-hover:scale-110 transition"></i>
+                    <h3 class="font-semibold text-gray-900">Design</h3>
+                    <p class="text-sm text-gray-500">85+ Jobs</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-xl hover:shadow-lg hover:border-brand/30 transition cursor-pointer group bg-gray-50">
+                    <i class="fa-solid fa-bullhorn text-3xl text-brand mb-3 group-hover:scale-110 transition"></i>
+                    <h3 class="font-semibold text-gray-900">Marketing</h3>
+                    <p class="text-sm text-gray-500">60+ Jobs</p>
+                </div>
+                <div class="p-6 border border-gray-100 rounded-xl hover:shadow-lg hover:border-brand/30 transition cursor-pointer group bg-gray-50">
+                    <i class="fa-solid fa-chart-line text-3xl text-brand mb-3 group-hover:scale-110 transition"></i>
+                    <h3 class="font-semibold text-gray-900">Finance</h3>
+                    <p class="text-sm text-gray-500">40+ Jobs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900">Featured Jobs</h2>
+                    <p class="text-gray-500 mt-2">Latest opportunities from top employers.</p>
+                </div>
+                <a href="#" class="text-brand font-semibold hover:underline hidden md:block">View all jobs <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">UX/UI Designer</h3>
+                            <p class="text-brand font-medium mt-1">Tech Innovations Inc</p>
+                        </div>
+                        <span class="bg-purple-50 text-brand text-xs px-3 py-1 rounded-full font-semibold">New</span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4 mt-4 text-sm text-gray-500">
+                        <span class="flex items-center"><i class="fa-solid fa-location-dot mr-2 text-red-400"></i> San Francisco</span>
+                        <span class="flex items-center"><i class="fa-solid fa-briefcase mr-2 text-gray-400"></i> Full-time</span>
+                        <span class="flex items-center"><i class="fa-solid fa-money-bill mr-2 text-green-500"></i> $100,000 - $150,000</span>
+                    </div>
+
+                    <p class="mt-4 text-gray-600 text-sm leading-relaxed">
+                        Design intuitive and beautiful user experiences for our products. We are looking for a creative mind to join our team...
+                    </p>
+
+                    <button class="mt-6 bg-brand text-white px-6 py-2 rounded-lg font-semibold hover:bg-brand-dark transition w-full md:w-auto">
+                        Apply Now
+                    </button>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900">Senior Software Engineer</h3>
+                            <p class="text-brand font-medium mt-1">Digital Solutions Ltd</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-4 mt-4 text-sm text-gray-500">
+                        <span class="flex items-center"><i class="fa-solid fa-location-dot mr-2 text-red-400"></i> New York</span>
+                        <span class="flex items-center"><i class="fa-solid fa-briefcase mr-2 text-gray-400"></i> Full-time</span>
+                        <span class="flex items-center"><i class="fa-solid fa-money-bill mr-2 text-green-500"></i> $130,000 - $180,000</span>
+                    </div>
+
+                    <p class="mt-4 text-gray-600 text-sm leading-relaxed">
+                        Oversee product development and strategy for our growing platform. You will lead a team of 5 engineers...
+                    </p>
+
+                    <button class="mt-6 bg-brand text-white px-6 py-2 rounded-lg font-semibold hover:bg-brand-dark transition w-full md:w-auto">
+                        Apply Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="#" class="text-brand font-semibold hover:underline">View all jobs <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-900 text-white text-center px-4">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
+            <p class="text-gray-400 mb-8 text-lg">Join thousands of professionals who have found their dream jobs through TalentBridge.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-brand text-white px-8 py-3 rounded-lg font-bold hover:bg-brand-dark transition shadow-lg shadow-brand/20">Create Profile</button>
+                <button class="border border-gray-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-gray-800 transition">Contact Us</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 border-t border-gray-800 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="text-brand font-bold text-xl mb-4">TalentBridge</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Your trusted partner in career success. We bridge the gap between talent and opportunity.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-brand transition">Home</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Jobs</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-brand transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><i class="fa-solid fa-envelope mr-2"></i> hello@talentbridge.com</li>
+                        <li><i class="fa-solid fa-phone mr-2"></i> +1-234-567-890</li>
+                        <li><i class="fa-solid fa-location-dot mr-2"></i> 123 Market Street, SF</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-500 text-sm">&copy; 2026 TalentBridge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        
+        <div id="chat-window" class="hidden bg-white w-80 rounded-xl shadow-2xl overflow-hidden mb-4 border border-gray-200 chat-enter">
+            <div class="bg-brand p-4 flex justify-between items-center text-white">
+                <span class="font-bold">TalentBridge Assistant</span>
+                <button onclick="toggleChat()" class="hover:text-purple-200"><i class="fa-solid fa-times"></i></button>
+            </div>
+            <div class="p-4 bg-gray-50 h-64 overflow-y-auto text-sm">
+                <div class="bg-white p-3 rounded-lg rounded-tl-none shadow-sm text-gray-700 border border-gray-100">
+                    Hello! 👋 How can I help you today? I can assist with job searches, applications, or answer questions.
+                </div>
+            </div>
+            <div class="p-3 bg-white border-t border-gray-100 flex gap-2">
+                <input type="text" placeholder="Ask me anything..." class="w-full text-sm outline-none text-gray-600 pl-2">
+                <button class="bg-brand text-white px-3 py-1 rounded-md text-xs font-bold hover:bg-brand-dark">Send</button>
+            </div>
+        </div>
+
+        <button onclick="toggleChat()" class="bg-brand text-white px-6 py-3 rounded-full shadow-lg hover:bg-brand-dark transition flex items-center gap-2 font-semibold">
+            <i class="fa-solid fa-comment-dots"></i> Chat
+        </button>
+    </div>
+
+    <script>
+        function toggleChat() {
+            const chatWindow = document.getElementById('chat-window');
+            if (chatWindow.classList.contains('hidden')) {
+                chatWindow.classList.remove('hidden');
+            } else {
+                chatWindow.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>

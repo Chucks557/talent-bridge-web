@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Listings - TalentBridge Recruitment</title>
+    <meta name="description" content="Browse available job opportunities at TalentBridge. Find your next career move.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">TalentBridge</div>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="jobs.html" class="active">Jobs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Available Jobs</h1>
+        <p>Find your perfect opportunity</p>
+    </section>
+
+    <!-- Jobs Section -->
+    <section class="jobs-section">
+        <div class="container">
+            <div class="jobs-layout">
+                <!-- Filters -->
+                <aside class="filters">
+                    <h3>Filter Jobs</h3>
+                    
+                    <div class="filter-group">
+                        <label for="searchInput">Search</label>
+                        <input type="text" id="searchInput" placeholder="Job title..." class="filter-input">
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="categorySelect">Category</label>
+                        <select id="categorySelect" class="filter-input">
+                            <option value="">All Categories</option>
+                            <option value="IT">IT & Tech</option>
+                            <option value="Business">Business</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Sales">Sales</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="locationSelect">Location</label>
+                        <select id="locationSelect" class="filter-input">
+                            <option value="">All Locations</option>
+                            <option value="San Francisco">San Francisco, CA</option>
+                            <option value="New York">New York, NY</option>
+                            <option value="Los Angeles">Los Angeles, CA</option>
+                            <option value="Chicago">Chicago, IL</option>
+                            <option value="Remote">Remote</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="typeSelect">Job Type</label>
+                        <select id="typeSelect" class="filter-input">
+                            <option value="">All Types</option>
+                            <option value="Full-time">Full-time</option>
+                            <option value="Part-time">Part-time</option>
+                            <option value="Contract">Contract</option>
+                        </select>
+                    </div>
+
+                    <button id="resetFilters" class="btn btn-outline" style="width: 100%; margin-top: 1rem;">Reset Filters</button>
+                </aside>
+
+                <!-- Jobs List -->
+                <main class="jobs-list">
+                    <div id="jobsContainer" class="jobs-grid">
+                        <!-- Jobs will be populated by JavaScript -->
+                    </div>
+                    <div id="noJobsMessage" class="no-jobs" style="display: none;">
+                        <p>No jobs found. Try adjusting your filters.</p>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>TalentBridge</h4>
+                    <p>Your trusted partner in career success</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="jobs.html">Jobs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: hello@talentbridge.com</p>
+                    <p>Phone: +1-234-567-890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TalentBridge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <button class="chatbot-toggle" id="chatbotToggle">💬 Chat</button>
+        <div class="chatbot" id="chatbot" style="display: none;">
+            <div class="chatbot-header">
+                <h3>TalentBridge Assistant</h3>
+                <button class="close-btn" id="closeChatbot">&times;</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    <p>Hello! 👋 How can I help you today? I can assist with job searches, applications, or answer questions.</p>
+                </div>
+            </div>
+            <div class="chatbot-input-area">
+                <input 
+                    type="text" 
+                    id="chatbotInput" 
+                    placeholder="Ask me anything..." 
+                    class="chatbot-input"
+                >
+                <button class="send-btn" id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="jobs.js"></script>
+</body>
+</html>
